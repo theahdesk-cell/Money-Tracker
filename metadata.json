@@ -1,0 +1,7 @@
+{
+  "name": "CorePrompting Super App",
+  "description": "A comprehensive AI-powered productivity tool featuring money tracking, task management, AI content generation, and image processing, unlocked via a 24-hour verification system.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
